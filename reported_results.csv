@@ -1,0 +1,9 @@
+table,dataset,method,burst,execution,context,map_0_5,map_0_5_0_95,params_m,fps
+Table 3,MS-Basketball,VideoMAE-v2,22.1,28.5,39.3,30.8,18.6,88.0,9.1
+Table 3,MS-Basketball,BSSTA-Net,28.5,31.3,40.8,34.1,21.6,31.2,14.2
+Table 5,MS-Football,VideoMAE-v2,21.5,29.8,37.5,29.6,17.9,,
+Table 5,MS-Football,BSSTA-Net,27.0,32.1,39.0,32.7,20.4,,
+Table 5,MS-Volleyball,VideoMAE-v2,20.8,29.1,37.2,29.0,17.4,,
+Table 5,MS-Volleyball,BSSTA-Net,26.2,31.5,38.5,32.1,19.8,,
+Table 5,MS-Aerobic,VideoMAE-v2,19.4,28.3,34.5,27.4,16.1,,
+Table 5,MS-Aerobic,BSSTA-Net,23.1,30.6,36.0,29.9,18.2,,
